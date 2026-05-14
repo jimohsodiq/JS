@@ -1,0 +1,45 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  background: darkblue;
+  max-width: 500px;
+  height: 500px;
+  align-items: center;
+  margin: auto;
+  margin-top: 30px;
+}
+
+span {
+  border: 1px solid #ffffff;
+  padding: 10px;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+h2 {
+  color: #ffffff;
+}
+
+h1 {
+  color: #ffffff;
+}
+
+.leader {
+  color: gold;
+  text-shadow: 0 0 15px gold;
+}
+
+button {
+  cursor: pointer;
+}
